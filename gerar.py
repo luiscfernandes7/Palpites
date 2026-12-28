@@ -29,7 +29,7 @@ def analisar(jogo, desporto):
             prob = sum(probs) / len(probs)
             casa, odd = max(((c, p[nome]) for c, p in casas if nome in p), key=lambda x: x[1])
             valor = prob * odd - 1
-            if not (0.02 <= valor <= 0.15 and odd <= 3.5):
+            if not (prob >= 0.70 and odd >= 1.20):
                 continue
             if mercado == "totals":
                 texto = f'{"Mais" if nome == "Over" else "Menos"} de {ponto} {"pontos" if desporto == "NBA" else "golos"}'
@@ -48,7 +48,7 @@ def main():
         with urllib.request.urlopen(url, timeout=30) as r:
             for jogo in json.load(r):
                 dicas += analisar(jogo, desporto)
-    dicas.sort(key=lambda d: -d["valor"])
+    dicas.sort(key=lambda d: -d["prob"])
     with open("dados.json", "w", encoding="utf-8") as f:
         json.dump({"atualizado": iso(agora), "dicas": dicas[:8]}, f, ensure_ascii=False, indent=1)
 
