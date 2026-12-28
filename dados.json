@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-12-28T19:46:24Z",
+ "atualizado": "2026-12-28T19:55:18Z",
  "dicas": [
   {
    "desporto": "NBA",
    "jogo": "Boston Celtics - Cleveland Cavaliers",
    "hora": "2026-12-29T01:10:00Z",
    "dica": "Vitória: Boston Celtics",
-   "odd": 1.29,
-   "casa": "1xBet",
-   "prob": 76.8,
-   "valor": -1.0
+   "odd": 1.23,
+   "casa": "Betclic FR 1.23",
+   "prob": 76.6,
+   "valor": -5.8
   },
   {
    "desporto": "NBA",
    "jogo": "Phoenix Suns - Golden State Warriors",
    "hora": "2026-12-29T02:10:00Z",
    "dica": "Vitória: Phoenix Suns",
-   "odd": 1.3,
-   "casa": "Coolbet",
-   "prob": 75.3,
-   "valor": -2.1
+   "odd": 1.25,
+   "casa": "Betclic FR 1.25",
+   "prob": 75.2,
+   "valor": -6.0
   }
  ]
 }
