@@ -14,7 +14,7 @@ const x=d.dicas.filter(t=>f=="Todos"||t.desporto==f);
 if(!x.length)lista.textContent="Hoje não há dicas com valor.";
 x.forEach(t=>{const a=document.createElement("article");
 [t.jogo+" ("+new Date(t.hora).toLocaleString("pt-PT",{weekday:"short",hour:"2-digit",minute:"2-digit"})+")",
-t.dica+" @ "+t.odd.toFixed(2)+" ("+t.casa+")",
+t.dica+" | "+t.casa,
 "Probabilidade estimada: "+t.prob+"% | Valor: "+t.valor+"%"].forEach((s,i)=>{const e=document.createElement(i==1?"b":"div");e.textContent=s;a.append(e)});
 lista.append(a)})}
 document.querySelectorAll("button").forEach(b=>b.onclick=()=>ver(b.textContent));ver("Todos")
