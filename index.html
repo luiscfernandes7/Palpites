@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palpites do dia</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui,sans-serif;max-width:520px;margin:auto;padding:16px}
+article{border:1px solid #8886;border-radius:12px;padding:12px;margin:12px 0}b{font-size:1.2rem}button{font:inherit;padding:6px 14px;margin-right:6px}</style></head>
+<body><h1>Palpites do dia</h1><p id="quando">A carregar…</p>
+<nav><button>Todos</button><button>Futebol</button><button>NBA</button></nav><div id="lista"></div>
+<p><small>18+. Apostar envolve risco de perda e pode viciar.</small></p>
+<script>
+fetch("dados.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+quando.textContent="Atualizado: "+new Date(d.atualizado).toLocaleString("pt-PT");
+function ver(f){lista.textContent="";
+const x=d.dicas.filter(t=>f=="Todos"||t.desporto==f);
+if(!x.length)lista.textContent="Hoje não há dicas com valor.";
+x.forEach(t=>{const a=document.createElement("article");
+[t.jogo+" ("+new Date(t.hora).toLocaleString("pt-PT",{weekday:"short",hour:"2-digit",minute:"2-digit"})+")",
+t.dica+" @ "+t.odd.toFixed(2)+" ("+t.casa+")",
+"Probabilidade estimada: "+t.prob+"% | Valor: +"+t.valor+"%"].forEach((s,i)=>{const e=document.createElement(i==1?"b":"div");e.textContent=s;a.append(e)});
+lista.append(a)})}
+document.querySelectorAll("button").forEach(b=>b.onclick=()=>ver(b.textContent));ver("Todos")
+}).catch(()=>quando.textContent="Ainda não há dados. Corre o programa no separador Actions.");
+</script></body></html>
