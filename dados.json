@@ -1,35 +1,25 @@
 {
- "atualizado": "2026-12-30T09:45:10Z",
+ "atualizado": "2026-12-31T09:46:25Z",
  "dicas": [
   {
    "desporto": "NBA",
-   "jogo": "Detroit Pistons - New Orleans Pelicans",
-   "hora": "2026-12-31T00:10:00Z",
-   "dica": "Vitória: Detroit Pistons",
+   "jogo": "Atlanta Hawks - Milwaukee Bucks",
+   "hora": "2026-12-31T20:10:00Z",
+   "dica": "Vitória: Atlanta Hawks",
+   "odd": 1.21,
+   "casa": "Betclic FR 1.21",
+   "prob": 78.1,
+   "valor": -5.5
+  },
+  {
+   "desporto": "NBA",
+   "jogo": "Charlotte Hornets - San Antonio Spurs",
+   "hora": "2026-12-31T18:10:00Z",
+   "dica": "Vitória: San Antonio Spurs",
    "odd": 1.25,
    "casa": "Betclic FR 1.25",
-   "prob": 75.3,
-   "valor": -5.9
-  },
-  {
-   "desporto": "NBA",
-   "jogo": "Toronto Raptors - Washington Wizards",
-   "hora": "2026-12-31T00:40:00Z",
-   "dica": "Vitória: Toronto Raptors",
-   "odd": 1.31,
-   "casa": "Betclic FR 1.31",
-   "prob": 71.4,
-   "valor": -6.4
-  },
-  {
-   "desporto": "NBA",
-   "jogo": "Golden State Warriors - Houston Rockets",
-   "hora": "2026-12-31T03:10:00Z",
-   "dica": "Vitória: Houston Rockets",
-   "odd": 1.33,
-   "casa": "Betclic FR 1.33",
-   "prob": 71.0,
-   "valor": -5.6
+   "prob": 75.4,
+   "valor": -5.7
   }
  ]
 }
