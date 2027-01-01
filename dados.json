@@ -1,25 +1,35 @@
 {
- "atualizado": "2026-12-31T09:46:25Z",
+ "atualizado": "2027-01-01T09:45:39Z",
  "dicas": [
   {
    "desporto": "NBA",
-   "jogo": "Atlanta Hawks - Milwaukee Bucks",
-   "hora": "2026-12-31T20:10:00Z",
-   "dica": "Vitória: Atlanta Hawks",
-   "odd": 1.21,
-   "casa": "Betclic FR 1.21",
-   "prob": 78.1,
-   "valor": -5.5
+   "jogo": "Utah Jazz - Boston Celtics",
+   "hora": "2027-01-02T02:40:00Z",
+   "dica": "Vitória: Boston Celtics",
+   "odd": 1.28,
+   "casa": "Betclic FR 1.28",
+   "prob": 74.2,
+   "valor": -5.0
   },
   {
    "desporto": "NBA",
-   "jogo": "Charlotte Hornets - San Antonio Spurs",
-   "hora": "2026-12-31T18:10:00Z",
-   "dica": "Vitória: San Antonio Spurs",
-   "odd": 1.25,
-   "casa": "Betclic FR 1.25",
-   "prob": 75.4,
-   "valor": -5.7
+   "jogo": "Toronto Raptors - Los Angeles Clippers",
+   "hora": "2027-01-02T00:40:00Z",
+   "dica": "Vitória: Toronto Raptors",
+   "odd": 1.28,
+   "casa": "Betclic FR 1.28",
+   "prob": 73.8,
+   "valor": -5.6
+  },
+  {
+   "desporto": "Futebol",
+   "jogo": "Middlesbrough - Preston North End",
+   "hora": "2027-01-01T15:00:00Z",
+   "dica": "Vitória: Middlesbrough",
+   "odd": 1.31,
+   "casa": "Betclic FR 1.26, Bwin DE 1.31",
+   "prob": 72.3,
+   "valor": -5.3
   }
  ]
 }
